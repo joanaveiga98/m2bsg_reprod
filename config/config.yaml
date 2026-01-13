@@ -1,0 +1,12 @@
+# Configuration for RNA-seq pipeline
+# M2 BSG - Automatic and reproducible analyses
+
+# SDRF file containing sample information from E-MTAB-8560
+study_sdrf_txt: "https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/560/E-MTAB-8560/Files/E-MTAB-8560.sdrf.txt"
+
+# Number of samples to process (2 as required)
+NB_SAMPLES: 2
+
+# Reference genome - Human GRCh38 chromosome 19 (for speed)
+fasta: "https://ftp.ensembl.org/pub/release-112/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.chromosome.19.fa.gz"
+gtf: "https://ftp.ensembl.org/pub/release-112/gtf/homo_sapiens/Homo_sapiens.GRCh38.112.gtf.gz"
